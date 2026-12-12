@@ -1,0 +1,4 @@
+git pull
+v="$(hhoyp)_" 
+git add -f .
+git commit -m "$v"
